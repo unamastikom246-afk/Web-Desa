@@ -5,6 +5,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
 import { LoginModal } from './components/LoginModal';
@@ -195,6 +196,9 @@ export default function App() {
             />
           )}
         </AnimatePresence>
+
+        {/* Vercel Speed Insights */}
+        <SpeedInsights />
 
       </div>
     </ThemeProvider>
